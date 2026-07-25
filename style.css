@@ -1,0 +1,446 @@
+/*=========================
+Google Font
+=========================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#000;
+    color:white;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+
+}
+
+
+/*=========================
+NAVBAR
+=========================*/
+
+nav{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:25px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    z-index:1000;
+
+    transition:.35s;
+
+}
+
+nav.scrolled{
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(12px);
+
+    padding:15px 8%;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:40px;
+
+    list-style:none;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:15px;
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:#e10600;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+/*=========================
+HERO
+=========================*/
+
+.hero{
+
+    height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.hero video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,.35),
+    rgba(0,0,0,.65),
+    rgba(0,0,0,.92));
+
+}
+
+.hero-content{
+
+    position:absolute;
+
+    top:50%;
+
+    left:8%;
+
+    transform:translateY(-50%);
+
+    width:650px;
+
+    z-index:10;
+
+}
+
+.subtitle{
+
+    letter-spacing:5px;
+
+    color:#bbb;
+
+    margin-bottom:15px;
+
+}
+
+.hero h1{
+
+    font-size:85px;
+
+    line-height:.95;
+
+    font-weight:900;
+
+}
+
+.description{
+
+    margin-top:30px;
+
+    color:#d0d0d0;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    width:500px;
+
+}
+
+.buttons{
+
+    margin-top:45px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    background:#e10600;
+
+    color:white;
+
+    padding:18px 38px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.btn-outline{
+
+    text-decoration:none;
+
+    color:white;
+
+    border:2px solid white;
+
+    padding:18px 38px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+.btn-outline:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+.scroll-indicator{
+
+    position:absolute;
+
+    bottom:35px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:#ccc;
+
+    letter-spacing:4px;
+
+    animation:float 2s infinite;
+
+}
+
+.instagram-section{
+
+    padding:120px 6%;
+    background:#050505;
+
+}
+
+.section-heading{
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+.section-heading h2{
+
+    font-size:48px;
+    font-weight:900;
+
+}
+
+.section-heading p{
+
+    color:#888;
+    margin-top:10px;
+
+}
+
+.reels-wrapper{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.reels-slider{
+
+    display:flex;
+    gap:30px;
+
+    overflow-x:auto;
+    scroll-behavior:smooth;
+
+    flex:1;
+
+    scrollbar-width:none;
+
+}
+
+.reels-slider::-webkit-scrollbar{
+
+    display:none;
+
+}
+
+.slide{
+
+    flex:0 0 360px;
+
+    min-width:360px;
+
+    height:640px;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    background:#111;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.instagram-media{
+
+    width:100% !important;
+    min-width:100% !important;
+    max-width:100% !important;
+
+    margin:0 !important;
+
+}
+
+.slider-btn{
+
+    width:60px;
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#111;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:28px;
+
+    transition:.3s;
+
+}
+
+.slider-btn:hover{
+
+    background:#e10600;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translate(-50%,0);
+
+}
+
+50%{
+
+transform:translate(-50%,12px);
+
+}
+
+100%{
+
+transform:translate(-50%,0);
+
+}
+
+}
+
+
+/*=========================
+Responsive
+=========================*/
+
+@media(max-width:900px){
+
+.hero-content{
+
+width:90%;
+
+}
+
+.hero h1{
+
+font-size:54px;
+
+}
+
+.description{
+
+width:100%;
+
+}
+
+.nav-links{
+
+display:none;
+
+}
+
+}
